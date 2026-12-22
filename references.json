@@ -1,0 +1,138 @@
+[
+  {
+    "category": "Market",
+    "title": "Open Government Data India",
+    "url": "https://data.gov.in/",
+    "keywords": "market size data India district customers research population",
+    "body": "Look up district or state datasets for the target segment. Check the survey year, units and coverage before using a count. Estimate reachable buyers separately from the total population.",
+    "checked": null
+  },
+  {
+    "category": "Market",
+    "title": "Agriculture data catalogue",
+    "url": "https://data.gov.in/sector/Agriculture",
+    "keywords": "agritech agriculture crops crop farmers farm farming rural yield prices",
+    "body": "Use India’s agriculture catalogue to look for crop and district records. Choose one region and season for a pilot. Check dates and distinguish production statistics from farmer counts.",
+    "checked": null
+  },
+  {
+    "category": "Competitors",
+    "title": "Plantix",
+    "url": "https://www.plantix.net/en/",
+    "keywords": "crop crops plant plantix",
+    "body": "Plantix offers crop diagnosis and farming guidance. For a photo-based crop product, compare language support, time to an answer and access to human help using the same field cases.",
+    "checked": "2026-12-18"
+  },
+  {
+    "category": "Competitors",
+    "title": "SWAYAM",
+    "url": "https://swayam.gov.in/",
+    "keywords": "education edtech courses teaching learning tutor tutoring coaching",
+    "body": "SWAYAM offers online courses. Compare an education pilot with a relevant course on completion support, feedback time and practical outcomes. Check current course and exam terms.",
+    "checked": "2026-12-18"
+  },
+  {
+    "category": "Channels",
+    "title": "Open Network for Digital Commerce",
+    "url": "https://www.ondc.org/",
+    "keywords": "shop commerce marketplace delivery stores shopping retail food ecommerce restaurant kirana sellers",
+    "body": "ONDC has buyer and seller network participants. Explore a seller app for a retail pilot and compare fees, fulfilment responsibilities and customer access with direct orders.",
+    "checked": null
+  },
+  {
+    "category": "Strategy",
+    "title": "Business planning guide",
+    "url": "https://www.sba.gov/business-guide/plan-your-business/write-your-business-plan",
+    "keywords": "canvas planning revenue pricing subscription business model partnerships market competition",
+    "body": "Map the paying segment, the benefit and how buyers will find you. Compare current alternatives, then test a revenue stream against delivery costs. Use this guide for planning methods only.",
+    "checked": null
+  },
+  {
+    "category": "Funding",
+    "title": "Startup India funding guide",
+    "url": "https://www.startupindia.gov.in/content/sih/en/looking_for_funding.html",
+    "keywords": "funding bootstrapping equity angels seed investors venture capital loan grants early prototype idea",
+    "body": "Compare self-funding, grants, debt and equity by stage. A pilot can test demand before fundraising. Record the milestone each rupee will buy and check repayment or ownership terms.",
+    "checked": null
+  },
+  {
+    "category": "Investors",
+    "title": "BHASKAR by Startup India",
+    "url": "https://www.startupindia.gov.in/bhaskar/home",
+    "keywords": "investors investor networking pitch individual mentor partners venture funding India",
+    "body": "BHASKAR brings investors, founders and mentors together. Prepare a one-page pitch with pilot evidence and a precise ask. Check sector and stage fit before approaching anyone.",
+    "checked": null
+  },
+  {
+    "category": "Incubators",
+    "title": "Atal Incubation Centres",
+    "url": "https://www.aim.gov.in/aic.php",
+    "keywords": "incubator incubation startup support university innovation student prototype coaching",
+    "body": "Atal Innovation Mission supports incubation centres at institutions and companies. Shortlist a centre by sector and geography, then check its current intake and mentoring offer.",
+    "checked": null
+  },
+  {
+    "category": "Schemes",
+    "title": "myScheme",
+    "url": "https://www.myscheme.gov.in/find-scheme",
+    "keywords": "government schemes grants eligibility state subsidies entrepreneurship India policy",
+    "body": "Use the scheme finder to compare programmes for your state and founder profile. Verify the application window, eligible activities and required evidence with the administering department.",
+    "checked": null
+  },
+  {
+    "category": "Schemes",
+    "title": "NIDHI PRAYAS 2.0",
+    "url": "https://nidhi.dst.gov.in/prayas2-0/",
+    "keywords": "hardware deeptech device prototype equipment manufacturing sensor robotics machine innovation electronics",
+    "body": "NIDHI PRAYAS supports technology prototyping. Check the current call, eligible prototype types and participating centres before including any funding in your plan.",
+    "checked": null
+  },
+  {
+    "category": "Recognition",
+    "title": "Startup India recognition",
+    "url": "https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html",
+    "keywords": "DPIIT startup recognition entity incorporation company India tax registration",
+    "body": "Check the current DPIIT recognition criteria for your entity. Startup India directs applicants to the National Single Window System. Check each benefit separately.",
+    "checked": null
+  },
+  {
+    "category": "Approvals",
+    "title": "Know Your Approvals",
+    "url": "https://www.nsws.gov.in/faqs",
+    "keywords": "approvals India state legal licence licenses registration compliance permits local business",
+    "body": "Use Know Your Approvals on NSWS with your actual location and activities. Confirm applicable central, state and municipal requirements with the relevant authorities before operating.",
+    "checked": null
+  },
+  {
+    "category": "Approvals",
+    "title": "FSSAI food licensing",
+    "url": "https://www.fssai.gov.in/business/about-foscos",
+    "keywords": "food meals restaurant kitchens catering snacks tiffin bakery kitchen grocery cooks",
+    "body": "For a food operation, use FSSAI’s FoSCoS portal to check registration or licensing by activity and premises. Verify the responsibilities of each cook, kitchen and platform separately.",
+    "checked": null
+  },
+  {
+    "category": "Competitors",
+    "title": "Swiggy",
+    "url": "https://www.swiggy.com/",
+    "keywords": "food meals delivery tiffin",
+    "body": "Swiggy supports online food ordering. Compare total delivered cost, ordering flexibility and delivery time for the same lunch.",
+    "checked": "2026-12-18"
+  },
+  {
+    "category": "Competitors",
+    "title": "Zoho Inventory",
+    "url": "https://www.zoho.com/inventory/",
+    "keywords": "inventory stock warehouse",
+    "body": "Zoho Inventory includes stock tracking and order fulfilment. Compare time to onboard a shop and record a stock adjustment.",
+    "checked": "2026-12-18"
+  },
+  {
+    "category": "Competitors",
+    "title": "Shopify",
+    "url": "https://www.shopify.com/in",
+    "keywords": "online store ecommerce",
+    "body": "Shopify supports online and in-person sales. Compare setup effort and the cost of processing a sample order.",
+    "checked": "2026-12-18"
+  }
+]

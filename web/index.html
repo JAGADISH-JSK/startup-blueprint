@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blueprint · Local startup planner</title>
+<link rel="icon" href="/static/logo.svg">
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/app.js"></script>
+<script defer src="/static/workspace.js"></script>
+<script defer src="/static/report.js"></script>
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="#create"><img src="/static/logo.svg" width="36" height="36" alt="">Blueprint</a>
+<nav aria-label="Main">
+<a href="#create" data-page="create"><i data-icon="plus"></i>New blueprint</a>
+<a href="#saved" data-page="saved"><i data-icon="folder"></i>My blueprints</a>
+<a href="#library" data-page="library"><i data-icon="database"></i>Knowledge base</a>
+</nav>
+<button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+<button id="status" class="status" title="Local model details"><span class="dot"></span><span id="model">Checking Ollama</span><i data-icon="chevron"></i></button>
+</div></header>
+<main>
+<section id="create" hidden>
+<div class="heading"><h1>Turn your idea into a blueprint<span>.</span></h1>
+<p>Describe your startup and get a practical, research-backed plan for your first 90 days.</p></div>
+<div class="layout">
+<form id="brief" class="card">
+<div class="form-title"><span class="square"><i data-icon="pencil"></i></span><h2>Startup details</h2></div>
+<div class="label-row"><label for="idea">Your startup idea</label><small id="count">0 / 800</small></div>
+<textarea id="idea" name="idea" maxlength="800" minlength="12" required placeholder="e.g. A mobile app that helps small farmers detect crop diseases from a photo and get advice in their local language."></textarea>
+<div class="examples"><small>Try an idea</small><button type="button" data-example="0"><i data-icon="leaf"></i>AgriTech</button><button type="button" data-example="1"><i data-icon="book"></i>EdTech</button><button type="button" data-example="2"><i data-icon="food"></i>Food delivery</button></div>
+<div class="pair">
+<div><label for="location">Target market</label><div class="field"><i data-icon="pin"></i><input id="location" name="location" required minlength="2" maxlength="70" value="India" placeholder="City or region in India"></div></div>
+<div><label for="budget">90-day budget</label><div class="field"><b>₹</b><input name="budget" id="budget" required inputmode="numeric" maxlength="14" value="2,00,000" aria-describedby="moneyHint"><small>INR</small></div><span id="moneyHint" hidden>Enter a whole amount between 1,000 and 1,00,00,00,000 rupees.</span></div>
+</div>
+<fieldset><legend>Current stage</legend><div class="stages">
+<label><input type="radio" name="stage" value="Idea" checked><i data-icon="bulb"></i>Idea</label>
+<label><input type="radio" name="stage" value="Prototype"><i data-icon="box"></i>Prototype</label>
+<label><input type="radio" name="stage" value="Launched"><i data-icon="rocket"></i>Launched</label>
+</div></fieldset>
+<details class="optional"><summary>Industry, team & pilot assumptions <small>Optional</small></summary>
+<div class="pair">
+<label>Industry<select name="industry"><option>Auto</option><option>Software</option><option>Food</option><option>Hardware</option><option>Retail</option><option>Education</option><option>Agriculture</option><option>Healthcare</option><option>Services</option></select></label>
+<label>First paying customer<input name="customer" maxlength="120" placeholder="e.g. College students"></label>
+<label>Team & resources<input name="team" maxlength="160" placeholder="e.g. Two cooks, one rider"></label>
+<label>Billing unit<input name="unit" maxlength="45" placeholder="e.g. weekly subscription"></label>
+<label>Price per unit (₹)<input name="price" type="number" min="1" max="100000000" placeholder="Illustrative if blank"></label>
+<label>Month-one sales (units)<input name="units" type="number" min="1" max="1000000" placeholder="Illustrative if blank"></label>
+</div></details>
+<label class="mode">Generation mode<select name="mode"><option value="Full">Full report · Granite analysis</option><option value="Quick">Quick draft · six AI passages + planning templates</option></select></label>
+<div id="alert" class="alert" hidden role="alert"></div>
+<button disabled class="primary generate" type="submit"><i data-icon="spark"></i>Generate blueprint<i data-icon="right"></i></button>
+<p id="availability" role="status"></p><div class="draft"><small id="draftNote"></small><button type="button" id="clearDraft">Clear form</button></div><div class="privacy"><i data-icon="lock"></i> Drafts and plans stay on this device</div>
+</form>
+<aside class="card preview">
+<img class="art" src="/static/launch.svg" alt="Technical drawing of a rocket taking off">
+<div class="inside"><h2>Inside your blueprint</h2>
+<ul>
+<li><i data-icon="grid"></i>Business model canvas</li>
+<li><i data-icon="chart"></i>Market &amp; competitor analysis</li>
+<li><i data-icon="wallet"></i>Cash flow &amp; break-even calculator</li>
+<li><i data-icon="flag"></i>90-day roadmap &amp; SWOT</li>
+<li><i data-icon="users"></i>Funding &amp; outreach draft</li>
+<li><i data-icon="shield"></i>Government schemes &amp; approvals</li>
+</ul>
+</div></aside>
+</div>
+</section>
+<section id="writing" hidden>
+<div class="card progress"><img class="art" src="/static/launch.svg" alt=""><div><h2>Building your blueprint</h2><p id="step" aria-live="polite">Looking up sources…</p>
+<div id="early"></div><div class="track"><span></span></div><p id="timing"></p><button class="secondary" id="cancel">Cancel generation</button></div></div>
+</section>
+<section id="saved" hidden></section><section id="library" hidden></section><section id="report" hidden></section>
+<footer><span><i data-icon="cpu"></i> IBM Granite 4.0 Micro via Ollama</span><span>Local workspace <b>·</b> India</span></footer>
+</main>
+<dialog id="info"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="detail"></div></dialog>
+</body>
+</html>

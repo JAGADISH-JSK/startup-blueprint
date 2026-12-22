@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 234" fill="none">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1538c0"/><stop offset=".65" stop-color="#2757e8"/><stop offset="1" stop-color="#4576ff"/></linearGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" stroke="#c5e1ff" stroke-opacity=".22" stroke-width=".8"/></pattern>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V4" stroke="#dbf4ff" stroke-width="1.5"/></pattern>
+<path id="star" d="M0-6Q0 0 5 0Q0 0 0 6Q0 0-5 0Q0 0 0-6Z" stroke="white" fill="white"/>
+<g id="tick" stroke="#aacaff"><path d="M-4 0H4M0-4V4"/></g>
+</defs>
+<path fill="url(#bg)" d="M0 0H440V234H0Z"/><path fill="url(#grid)" d="M0 0H440V234H0Z"/>
+<g stroke="#b9ddff" opacity=".62" stroke-width=".8"><circle cx="220" cy="117" r="92"/><circle cx="220" cy="117" r="101" stroke-dasharray="3 6"/><ellipse cx="220" cy="117" rx="196" ry="43" transform="rotate(-18 220 117)"/>
+<path d="M55 234 325 0M113 234 383 0M220 8V222M36 117H404" stroke-dasharray="5 5"/>
+<path d="M134 70H75L48 96H24M295 159H363L383 139H420"/><circle cx="134" cy="70" r="3" fill="white"/><circle cx="295" cy="159" r="3" fill="white"/>
+</g>
+<g fill="#e6f2ff" font-family="monospace" font-size="8" letter-spacing="1"><text x="23" y="26">FIG. 01</text><text x="351" y="215">LAUNCH</text></g>
+<g fill="white"><circle cx="92" cy="145" r="2.7"/><circle cx="34" cy="190" r="1.7"/><circle cx="388" cy="78" r="3"/><circle cx="159" cy="36" r="1.5"/><circle cx="259" cy="190" r="2.5"/><circle cx="374" cy="29" r="1.5"/></g>
+<use href="#star" x="105" y="47"/><use href="#star" x="349" y="107"/><use href="#star" x="80" y="186"/><use href="#star" x="284" y="208"/>
+<use href="#tick" x="400" y="20"/><use href="#tick" x="60" y="120"/><use href="#tick" x="320" y="180"/><use href="#tick" x="180" y="60"/>
+<g transform="translate(225 110) rotate(48)" stroke="#f1fbff" stroke-linejoin="round" stroke-linecap="round">
+<g stroke-width="1.2"><path d="M-15 64Q-30 90 0 153Q28 99 15 64Z" fill="url(#hatch)"/><path d="M-10 69Q-16 94 0 124Q16 94 10 69Z" fill="#fff"/><path d="M-22 98V142M24 87V129M34 70V104M-32 83V117" opacity=".8"/></g>
+<g fill="#1d46c7" stroke-width="2"><path d="M-23 6Q-57 30-49 77L-24 55-13 49Z"/><path d="M23 6Q57 30 49 77L24 55 13 49Z"/><path d="M-14 46-20 67Q0 73 20 67L14 46Z"/><path d="M0-103Q-47-52-20 51Q0 57 20 51Q47-52 0-103Z" fill="#305ce1"/></g>
+<path d="M0-103Q-13-42-2 54L-20 51Q-47-52 0-103Z" fill="url(#hatch)"/><path d="M0-103Q19-81 24-53Q0-47-24-53Q-18-84 0-103Z" fill="#daeaff" stroke-width="1.6"/>
+<path d="M0-102Q-11-73-9-51" stroke="#466aff"/>
+<path d="M-25-46Q0-40 25-46M-24 37Q0 44 24 37M-22 44Q0 51 22 44M-19 61Q0 66 19 61" stroke-width="1.5"/>
+<circle cy="-14" r="18" fill="#224acc" stroke-width="2"/><circle cy="-14" r="13" fill="#83afff" stroke-width="2"/><path d="m-9-12 10-11M-6-7 5-19" stroke-width="2"/>
+<path d="M0 16Q-7 47 0 80Q7 47 0 16Z" fill="#c2dcff" stroke-width="1.5"/><path d="M-37 34-47 69-27 50M37 34 47 69 27 50" fill="url(#hatch)"/>
+</g></svg>

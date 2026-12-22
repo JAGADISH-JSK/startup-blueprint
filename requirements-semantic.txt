@@ -1,0 +1,4 @@
+# Optional. Install only for ranking uploaded documents with a local MiniLM model.
+torch>=2.6,<3
+transformers>=4.50,<6
+safetensors>=0.5,<1
